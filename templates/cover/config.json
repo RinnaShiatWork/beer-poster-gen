@@ -1,0 +1,41 @@
+{
+  "_说明": "公众号封面图的设计规范表",
+
+  "template": "assets/template_cover.png",
+  "scale": 2,
+  "_scale说明": "底图是 Figma 导出的 2x，坐标和字号都按 1x 填，自动乘 2",
+
+  "output_dir": "output",
+
+  "fonts": {
+    "cn":   "assets/fonts/HarmonyOS_Sans_SC_Black.ttf",
+    "en":   "assets/fonts/HarmonyOS_Sans_SC_Black.ttf",
+    "date": "assets/fonts/HarmonyOS_Sans_SC_Black.ttf"
+  },
+
+  "font_sizes": {
+    "cn":   100,
+    "en":   60,
+    "date": 50
+  },
+
+  "colors": {
+    "cn":   [255, 255, 255],
+    "en":   [255, 255, 255],
+    "date": [252, 223, 35]
+  },
+  "_colors说明": "中文/英文白色，日期黄色 #FCDF23",
+
+  "text_area": {
+    "top": 0,
+    "bottom": 480
+  },
+  "_text_area说明": "文字居中的区域（1x 坐标）。现在是整个画面高度居中",
+
+  "gaps": {
+    "cn_en": 8,
+    "en_date": 8,
+    "date_bottom": 40
+  },
+  "_gaps说明": "cn_en = 中英间距, date_bottom = 日期距底部的距离（1x）"
+}

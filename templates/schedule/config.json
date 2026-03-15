@@ -1,0 +1,71 @@
+{
+  "_说明": "日程表长图的设计规范表，所有颜色、字号、间距都在这里改",
+
+  "width": 1080,
+  "scale": 2,
+  "_scale说明": "最终输出宽度 = width × scale = 2160px。所有字号和间距自动 ×scale，不用手动算",
+
+  "header_image": "assets/schedule_header.png",
+  "footer_image": "assets/schedule_footer.png",
+  "_图片说明": "Header / Footer 固定图片，宽度会自动缩放到 width × scale",
+
+  "output_dir": "output",
+
+  "colors": {
+    "bg_red": [232, 54, 49],
+    "bg_dark_red": [232, 54, 49],
+    "text_white": [255, 255, 255],
+    "text_yellow": [252, 223, 35]
+  },
+  "_colors说明": "bg_red = 主背景 #E83631, bg_dark_red = 贴士区（现在和主背景同色）, text_yellow = #FCDF23",
+
+  "fonts": {
+    "title":        "assets/fonts/HarmonyOS_Sans_SC_Black.ttf",
+    "subtitle":     "assets/fonts/HarmonyOS_Sans_SC_Black.ttf",
+    "event_title":  "assets/fonts/HarmonyOS_Sans_SC_Black.ttf",
+    "event_detail": "assets/fonts/HarmonyOS_Sans_SC_Bold.ttf",
+    "tips_title":   "assets/fonts/HarmonyOS_Sans_SC_Black.ttf",
+    "tips_body":    "assets/fonts/HarmonyOS_Sans_SC_Bold.ttf"
+  },
+
+  "font_sizes": {
+    "title": 85,
+    "subtitle": 56,
+    "event_title": 42,
+    "event_detail": 36,
+    "tips_title": 72,
+    "tips_body": 36
+  },
+  "_font_sizes说明": "1x 字号（和 Figma 一样）。输出时自动 ×2",
+
+  "padding_x": 48,
+  "_padding_x说明": "左右内边距（1x），文字离图片左右边缘的距离",
+
+  "line_spacing_ratio": 1.5,
+  "_line_spacing说明": "行间距倍数。1.5 = 行高是字号的 1.5 倍",
+
+  "title_area": {
+    "padding_top": 40,
+    "gap": 4,
+    "padding_bottom": 48,
+    "align": "left"
+  },
+  "_title_area说明": "大标题区左对齐。gap = '杭州站 日程表' 和 '5.16-5.18' 之间距离",
+
+  "event_area": {
+    "padding_top": 32,
+    "title_detail_gap": 16,
+    "padding_bottom": 32,
+    "divider_height": 0
+  },
+  "_event_area说明": "每个活动条目。title = 白色标题, detail = 黄色详情。divider_height=0 不画分割线",
+
+  "tips_area": {
+    "padding_top": 36,
+    "title_body_gap": 16,
+    "padding_bottom": 36,
+    "title_align": "right",
+    "body_align": "right"
+  },
+  "_tips_area说明": "#出行贴士 标题右对齐，正文右对齐"
+}
